@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Box, Typography, useMediaQuery, useTheme } from "@mui/material";
 import { Link } from "react-router-dom";
 import { Sidebar, Menu, MenuItem, SubMenu } from 'react-pro-sidebar';
-import Profile from "../assets/profile-1.jpg";
+import Profile from "../assets/SBI_Profile.png";
 
 // Import all necessary icons
 import HomeOutlinedIcon from "@mui/icons-material/HomeOutlined";
@@ -88,24 +88,21 @@ const adminNavigation: NavigationData = [
     category: "Management",
     items: [
       {
-        title: "User Management",
-        to: "/admin/usermanagement",
+        title: "Patient Management",
+        to: "/admin/",
         icon: <PeopleOutlinedIcon />,
         subItems: [
-          { title: "Students", to: "/admin/studentmanagement" },
-          { title: "Teachers", to: "/admin/teachermanagement" },
-          { title: "All Users", to: "/admin/usermanagement" },
+          { title: "Patient Records", to: "/admin/" },
+          { title: "Patient Registration", to: "/admin/" },
+          { title: "Animal Bite Records", to: "/admin/" },
+          { title: "Patient History", to: "/admin/" },
         ]
       },
       {
-        title: "Academics",
-        to: "/admin/academicmanagement",
+        title: "Animal Bite Registration",
+        to: "/admin/",
         icon: <SchoolOutlinedIcon />,
-        subItems: [
-          { title: "Classes", to: "/admin/classmanagement" },
-          { title: "Academic Setup", to: "/admin/academicmanagement" },
-          { title: "Grading System", to: "/admin/gradingsystem" },
-        ]
+      
       },
       {
         title: "Contacts",
@@ -384,7 +381,7 @@ const SidebarComponent: React.FC<SidebarComponentProps> = ({ isCollapsed, toggle
                   color={colors.grey[100]}
                   sx={{ fontSize: { xs: ".8rem", sm: "1rem", md: "1.1rem" } }}
                 >
-                  AdminDashboard.
+                  SBI ABC Management System
                 </Typography>
                 <MenuOutlinedIcon
                     style={{
@@ -419,7 +416,7 @@ const SidebarComponent: React.FC<SidebarComponentProps> = ({ isCollapsed, toggle
                   fontWeight="500"
                   sx={{ fontSize: { xs: ".8rem", sm: "1.2rem", md: "1.5rem" }, m: "10px 0 0 0" }}
                 >
-                  IvanDancil
+                  SBI Medical
                 </Typography>
                 <Typography
                     variant="h5"
