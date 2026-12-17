@@ -1,10 +1,11 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-const GITHUB_REPO_NAME = 'ResponsiveDashboard';
+const GITHUB_REPO_NAME = 'SBI_Dashboard_Abuyog'
 
-// https://vite.dev/config/
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [react()],
-  base: `/${GITHUB_REPO_NAME}/`,
-})
+  base: mode === 'production'
+    ? `/${GITHUB_REPO_NAME}/`
+    : '/',
+}))
